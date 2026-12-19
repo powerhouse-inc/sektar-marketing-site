@@ -1,0 +1,66 @@
+{/*
+  Planned on 2026-12-19 from docs/superpowers/specs/2026-12-19-vat-country-design.md
+  in sektar. Not checked against the code and not run in the app. Not released yet,
+  so every behaviour stays marked. The law references are the law, not planned.
+  Where this page and the product disagree: docs/GAPS.md.
+*/}
+
+# VAT
+
+Sektar's VAT follows Belgium today: invoice lines offer 21 %, 12 % and 6 %, new lines start at 21 %, and some of the legal mentions for invoices without VAT cite Belgian law.
+
+The VAT country changes that. <Planned /> You choose a country for your books, and it decides the rates and the legal mentions. <Planned /> You can still edit the rates. <Planned />
+
+## What the VAT country decides
+
+- The rates an invoice line offers. <Planned />
+- The rate a new invoice line starts with: the rate of the line above it, or the standard rate for the first line. <Planned />
+- The first line of the New invoice form, which starts at the standard rate. <Planned />
+- The VAT on a new expense, which Sektar works out from the amount at the standard rate. <Planned />
+- The legal mentions you can pick for a line without VAT. <Planned />
+
+## The countries
+
+| Country | Rates | Standard rate |
+| --- | --- | --- |
+| Germany | 19 %, 7 % <Planned /> | 19 % <Planned /> |
+| Belgium | 21 %, 12 %, 6 % | 21 % |
+
+Books without a country follow Belgium, as they do today. <Planned />
+
+## Legal mentions
+
+The mentions that apply in every EU country stay for every country. <Planned /> Each country adds its own. <Planned /> Belgium keeps the Belgian mentions it has today. <Planned /> Germany adds its own reverse-charge wording: one for selling to a business in another EU country, and one for reverse charge within Germany. <Planned />
+
+For Germany, Sektar adds mentions that cite these laws: <Planned />
+
+| Case | Law |
+| --- | --- |
+| Reverse charge, business in another EU country | Art. 196 Council Directive 2006/112/EC |
+| Reverse charge within Germany | § 13b UStG |
+| Intra-community supply | § 4 Nr. 1b, § 6a UStG |
+| Export | § 4 Nr. 1a, § 6 UStG |
+| Outside the scope of German VAT | § 3a Abs. 2 UStG |
+| VAT exempt | § 4 UStG |
+| Small-business rule | § 19 UStG |
+
+Sektar offers these mentions. <Planned /> It doesn't tell you which one applies to your invoice. <Planned />
+
+## The VAT setting
+
+Choose **Settings → VAT** to set your country and rates. <Planned />
+
+- **Country:** Germany or Belgium. <Planned />
+- **Rates:** the rates your invoice lines offer. Sektar fills them in from the country, and you can edit them. Separate rates with commas; the first is the standard rate. <Planned />
+
+Choose **Use the country's rates** to put the country's rates back. <Planned /> Changing the country puts that country's rates back too: rates you edited are replaced. <Planned />
+
+## Existing invoices and expenses
+
+Changing the country or the rates doesn't change invoices or expenses you already have. They keep their rates and their legal mentions. <Planned />
+
+## What Sektar doesn't do yet
+
+- Rates that change over time. Sektar uses one set of rates, the ones in the setting. <Planned />
+- The VAT rules for selling to consumers in other EU countries (OSS).
+- Countries other than Germany and Belgium.
