@@ -81,3 +81,16 @@ The home page's copy is in `sektar-design-elements/design-system/site.html`.
 | No published image | The quick start builds from source. The release image is built for Vetra as the App's `host` artifact | `hosts/cli`, `sektar/.github/workflows/vetra.yml` |
 | Two Docker paths | `hosts/cli/Dockerfile` is the real one. The root `Dockerfile` and `docker/` are the project template's: a generic Connect and switchboard, still built by `sync-and-publish.yml` | Remove them, or say what they are for |
 | The Compose file may break without a Google client | It mounts two client files by default. If they're missing, Docker creates directories at those paths, and the relay check counts that as "own client mounted". Not run | `hosts/cli/docker-compose.yml`, `hosts/cli/oauth-relay.js` |
+
+## E-invoices
+
+Planned on 2026-12-19. The page `e-invoices` was written first; the code is on
+`sektar`'s `feat/e-invoices-zugferd` branch and not released. The spec is
+`docs/superpowers/specs/2026-12-19-e-invoices-zugferd-design.md` in `sektar`.
+
+| Gap | Today | Where |
+| --- | --- | --- |
+| E-invoice download | Planned, not released: **Download e-invoice** (ZUGFeRD PDF) and **XML only**, for issued invoices, blocked while the German rules show errors | `sektar` spec, goals 2, 3 |
+| Ready for e-invoice | Planned, not released: on a German seller's outgoing invoices the panel replaces Ready for Peppol and shows the German rules | `sektar` spec, goal 6 |
+| Tax number | Planned, not released: the seller's **Tax number** field, on the e-invoice and the printed invoice | `sektar` spec, goal 4 |
+| When it is offered, and the E-invoices setting | Planned, not released: by country, with Automatic, Always and Off in Settings → E-invoices | `sektar` spec, goal 5 |

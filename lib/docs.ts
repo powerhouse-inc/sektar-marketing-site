@@ -19,6 +19,13 @@ export const DOCS: readonly DocPage[] = [
       "The Sektar Desktop App, Sektar Cloud and Self-hosted Sektar compared: who runs each one, and where your documents are.",
     preliminary: true,
   },
+  {
+    slug: "e-invoices",
+    title: "E-invoices",
+    description:
+      "German e-invoices (ZUGFeRD) from Sektar: when they are offered, how to download one, and what has to be filled in first.",
+    preliminary: true,
+  },
 ];
 
 export const docBySlug = (slug: string) => DOCS.find((doc) => doc.slug === slug);
