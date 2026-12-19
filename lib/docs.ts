@@ -33,6 +33,13 @@ export const DOCS: readonly DocPage[] = [
       "The VAT country in Sektar: the rates and legal mentions for Germany and Belgium, and how to change the rates.",
     preliminary: true,
   },
+  {
+    slug: "business",
+    title: "Your business",
+    description:
+      "Your business details in Sektar: where you enter them, and how new invoices, the seller editor and the VAT country use them.",
+    preliminary: true,
+  },
 ];
 
 export const docBySlug = (slug: string) => DOCS.find((doc) => doc.slug === slug);

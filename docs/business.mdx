@@ -1,0 +1,53 @@
+{/*
+  Planned on 2026-12-19 from docs/superpowers/specs/2026-12-19-business-details-design.md
+  in sektar. Not checked against the code and not run in the app. Not released yet,
+  so every new behaviour stays marked. The paragraph on how Sektar fills in your
+  details today is from the product as it is.
+  Where this page and the product disagree: docs/GAPS.md.
+*/}
+
+# Your business
+
+Sektar has no place for your own business details today. A new invoice copies your details from your most recent outgoing invoice, and so does **Use them** in the seller editor. On new books, or after a move, they are wrong until you fix them by hand on an invoice.
+
+Your business details change that. <Planned /> You enter them once, in one place, and Sektar uses them for every invoice you start with New invoice. <Planned />
+
+## What you enter
+
+Choose **Settings → Business**. <Planned /> The fields come in three groups. <Planned /> Each one saves when you leave it. <Planned />
+
+| Group | Fields |
+| --- | --- |
+| Business | Name, Street, Address line 2, Postcode, City, Region, Country, Email, Phone <Planned /> |
+| Tax | VAT number, Tax number, Company number <Planned /> |
+| Bank | IBAN, BIC, Account holder <Planned /> |
+
+Country is a two-letter code, such as DE or BE. <Planned /> Anything else shows an error next to the field. <Planned />
+
+Sektar tidies what you type. <Planned /> The country and the VAT number are put in capitals, and the VAT number and the IBAN lose their spaces. <Planned /> The tax number stays as you typed it, without spaces at the ends. <Planned /> Leave a field empty to clear it. <Planned />
+
+## Where Sektar uses them
+
+- **New invoice:** the form fills in you as the seller. <Planned />
+- **Use them:** the seller editor's button fills in the same details. <Planned />
+
+Both take your business details when they have a name. <Planned /> Without one, they copy from your most recent outgoing invoice, as they do today. <Planned /> If only some fields are filled in, Sektar uses those, and empty fields don't blank out anything on the invoice. <Planned />
+
+## Bank details on new invoices
+
+When you have set an IBAN, a new sales invoice gets your bank details as its payment instructions: a credit transfer with your IBAN, your BIC and your account holder. <Planned />
+
+## The VAT country
+
+When your books have no VAT country, and your business country is Germany or Belgium, the VAT country follows your business country. <Planned /> A VAT country you chose in [Settings → VAT](/docs/vat) always wins. <Planned />
+
+## Existing invoices
+
+Changing your business details doesn't change invoices you already have. <Planned /> They keep the details they were made with. <Planned />
+
+## What isn't covered
+
+- A logo.
+- More than one business in the same books.
+- The layout of the invoice.
+- A contact person.
