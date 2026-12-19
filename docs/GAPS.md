@@ -94,3 +94,15 @@ Planned on 2026-12-19. The page `e-invoices` was written first; the code is on
 | Ready for e-invoice | Planned, not released: on a German seller's outgoing invoices the panel replaces Ready for Peppol and shows the German rules | `sektar` spec, goal 6 |
 | Tax number | Planned, not released: the seller's **Tax number** field, on the e-invoice and the printed invoice | `sektar` spec, goal 4 |
 | When it is offered, and the E-invoices setting | Planned, not released: by country, with Automatic, Always and Off in Settings → E-invoices | `sektar` spec, goal 5 |
+
+## VAT
+
+Planned on 2026-12-19. The page `vat` was written first; the code is on
+`sektar`'s `feat/vat-country` branch and not released. The spec is
+`docs/superpowers/specs/2026-12-19-vat-country-design.md` in `sektar`.
+
+| Gap | Today | Where |
+| --- | --- | --- |
+| VAT country | Planned, not released: Germany or Belgium decides the rates, the starting rate, the New invoice form, the VAT on new expenses and the legal mentions. Books without a country follow Belgium | `sektar` spec, goals 1, 2, 4 |
+| Settings → VAT | Planned, not released: **Country** and **Rates**, filled in from the country and editable, with **Use the country's rates** | `sektar` spec, goal 3 |
+| German legal mentions | Planned, not released: the UStG mentions for reverse charge, intra-community supply, export, outside the scope, exempt and the small-business rule | `sektar` spec, goal 5 |

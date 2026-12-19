@@ -26,6 +26,13 @@ export const DOCS: readonly DocPage[] = [
       "German e-invoices (ZUGFeRD) from Sektar: when they are offered, how to download one, and what has to be filled in first.",
     preliminary: true,
   },
+  {
+    slug: "vat",
+    title: "VAT",
+    description:
+      "The VAT country in Sektar: the rates and legal mentions for Germany and Belgium, and how to change the rates.",
+    preliminary: true,
+  },
 ];
 
 export const docBySlug = (slug: string) => DOCS.find((doc) => doc.slug === slug);
