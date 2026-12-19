@@ -106,3 +106,16 @@ Planned on 2026-12-19. The page `vat` was written first; the code is on
 | VAT country | Planned, not released: Germany or Belgium decides the rates, the starting rate, the New invoice form, the VAT on new expenses and the legal mentions. Books without a country follow Belgium | `sektar` spec, goals 1, 2, 4 |
 | Settings → VAT | Planned, not released: **Country** and **Rates**, filled in from the country and editable, with **Use the country's rates** | `sektar` spec, goal 3 |
 | German legal mentions | Planned, not released: the UStG mentions for reverse charge, intra-community supply, export, outside the scope, exempt and the small-business rule | `sektar` spec, goal 5 |
+
+## Your business
+
+Planned on 2026-12-19. The page `business` was written first; the code is on
+`sektar`'s `feat/business-details` branch and not released. The spec is
+`docs/superpowers/specs/2026-12-19-business-details-design.md` in `sektar`.
+
+| Gap | Today | Where |
+| --- | --- | --- |
+| Settings → Business | Planned, not released: your name, address, tax and bank details in three groups, saved per field. Today there is no such place | `sektar` spec, goals 1, 2 |
+| One source for your details | Planned, not released: the New invoice form and **Use them** take your business details, and fall back to the most recent outgoing invoice without a name. Today they always copy from that invoice | `sektar` spec, goal 3 |
+| Bank details as payment instructions | Planned, not released: a new sales invoice gets a credit transfer with your IBAN, BIC and account holder | `sektar` spec, goal 3 |
+| VAT country follows the business country | Planned, not released: with no VAT country set, Germany or Belgium as business country decides the VAT profile | `sektar` spec, goal 4 |
