@@ -1,0 +1,74 @@
+{/*
+  Planned on 2026-12-19 from docs/superpowers/specs/2026-12-19-e-invoices-zugferd-design.md
+  in sektar. Checked on 2026-12-19 against sektar's feat/e-invoices-zugferd branch:
+  read from the code and its tests, not run in the app. Not released yet, so every
+  behaviour stays marked. The legal dates are the law, not planned.
+  Where this page and the product disagree: docs/GAPS.md.
+*/}
+
+# E-invoices
+
+An e-invoice is an invoice that a computer can read. Sektar makes German e-invoices in the ZUGFeRD form: a PDF that looks like your invoice, with the invoice data inside it. Your client can open the PDF like any other, and their software reads the data. <Planned />
+
+German businesses must be able to receive e-invoices. They must send them to other German businesses from 1 January 2027 if their turnover was more than €800,000 the year before, and from 1 January 2028 for everyone.
+
+Everything happens on your computer, in your browser. Sektar makes the file on your computer; nothing is sent anywhere. <Planned />
+
+## When Sektar offers an e-invoice
+
+Sektar decides for each invoice you send, from the countries of the seller and the buyer. <Planned />
+
+| Seller to buyer | What Sektar does |
+| --- | --- |
+| Germany to Germany | The e-invoice is the main action. <Planned /> |
+| Germany to elsewhere | The e-invoice is offered as an extra. <Planned /> |
+| Belgium to Belgium | The Peppol checks stay as they are, and the e-invoice is offered as an extra. <Planned /> |
+| Everyone else | The e-invoice is offered as an extra. <Planned /> |
+
+You can change this with the [E-invoices setting](#the-e-invoices-setting).
+
+## Downloading an e-invoice
+
+On an issued invoice, choose **Download e-invoice** to get the ZUGFeRD PDF. Choose **XML only** to get just the invoice data, to send next to your own PDF. <Planned />
+
+You can't download an e-invoice for a draft. Issue the invoice first. A void invoice has no e-invoice. <Planned />
+
+While the **Ready for e-invoice** panel shows errors, both buttons are blocked. Fix the errors and they work again. If the panel shows the Peppol checks instead, the buttons say what the e-invoice still needs. <Planned />
+
+The e-invoice stays as you issued it: payments you record later don't change it. <Planned />
+
+The PDF looks like your printed invoice. The printed invoice shows your tax number too. <Planned />
+
+## Ready for e-invoice
+
+This panel lists what is missing or wrong before the invoice can be an e-invoice. On the invoices a German seller sends, it replaces the Ready for Peppol panel, unless the E-invoices setting is **Off**. Everyone else keeps the Ready for Peppol panel. <Planned />
+
+It shows the German rules: <Planned />
+
+- your VAT number or your tax number; for intra-community supplies and exports, your VAT number
+- a due date or payment terms
+
+It also warns when the invoice has no delivery date or period. The warning doesn't block the download. <Planned />
+
+The Peppol advice, such as a buyer reference or a Peppol address, only shows when the Peppol checks apply. <Planned />
+
+## Tax number
+
+German freelancers and small businesses often have a tax number and no VAT number. Fill in **Tax number** on the seller, and Sektar puts it on the e-invoice and the printed invoice. <Planned />
+
+The field shows for German sellers, and for any seller where it is filled in. <Planned />
+
+## The E-invoices setting
+
+The **E-invoices** setting, in **Settings → E-invoices**, changes when Sektar offers an e-invoice. <Planned />
+
+- **Automatic:** what the table above says. This is the default. <Planned />
+- **Always:** the e-invoice is the main action on every invoice you send. <Planned />
+- **Off:** Sektar shows no e-invoice buttons. <Planned />
+
+## What Sektar doesn't do yet
+
+- Send invoices over Peppol, including between Belgian businesses. Sektar only checks them.
+- XRechnung, the form German public bodies ask for.
+- Portugal's rules for invoicing software.
+- Direct debit as the payment means of an e-invoice.
